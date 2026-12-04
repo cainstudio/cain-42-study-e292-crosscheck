@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e292-crosscheck-2026-11-25",
+  "seal": "OMEGA-000000247",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-25T15:32:25Z",
+  "sealed_merkle_root": "41617810025001fba7615dedb8511fa23562951ed657c78731fdc692d426a718",
+  "root_matches": true,
+  "study_verdict": "CROSSCHECK_SUPPORTED"
+ }
+]

@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e292-crosscheck-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e292-crosscheck-2026-11-25/",
+   "decision_id": "fd_5770916c6e554108941aefbd",
+   "ip_flagged": 0,
+   "merkle_root": "41617810025001fba7615dedb8511fa23562951ed657c78731fdc692d426a718",
+   "seal_label": "OMEGA-000000247",
+   "seal_number": 247,
+   "sealed_at": "2026-11-25T15:32:25Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e292_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e292.verify.v1\", \"checks\": 19, \"passed\": 19, \"failed\": [], \"verdict\": \"CROSSCHECK_SUPPORTED\", \"external_review\": \"NOT_OBTAINED\"}"
+  }
+ }
+}
