@@ -1,0 +1,30 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 1,
+  "PASS": 1,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 1,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "e292-crosscheck-2026-11-25",
+   "seal": "OMEGA-000000247",
+   "listing": "MANIFEST.json",
+   "files_verified": 12,
+   "verifier": "verify_e292_offline.py",
+   "tail": "{\"schema\": \"cain42.e292.verify.v1\", \"checks\": 19, \"passed\": 19, \"failed\": [], \"verdict\": \"CROSSCHECK_SUPPORTED\", \"external_review\": \"NOT_OBTAINED\"}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  }
+ ]
+}
